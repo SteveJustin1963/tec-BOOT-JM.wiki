@@ -1,8 +1,10 @@
 Welcome to the 16.1-tecBOOT wiki!
+A simple TEC-1 bootloader using NMI, RESET, CLOCK, A15 and 2 chip TTL.
 
 
 # Introduction
 Project adapted from http://www.z80.info/jmz8boot.htm
+
 
 # Observe and Question 
 Find a simple boatloader to transfer code to the TEC1, so larger programs can follow.
