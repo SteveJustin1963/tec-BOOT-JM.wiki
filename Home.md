@@ -17,8 +17,7 @@ Use  “Z80 Bootloader. Uses NMI, RESET, CLOCK, A15”
 Bootloading Z80 using NMI, RESET and CLOCK.
 Z80 system without ROM. Using NMI, RESET and CLOCK to bootload.
 
-Learn Turbo Pascal, 
-document code as flowchart. with https://code2flow.com/
+
 
 
 ## Prediction
@@ -95,8 +94,13 @@ See next pages
 Pascal Source to control
  - use lpt port
 
-Convert pascal listing to 
+***
 
+Convert pascal listing to 
+Learn Turbo Pascal, 
+document code as flowchart. with https://code2flow.com/
+
+***
 
 
 ## Test
