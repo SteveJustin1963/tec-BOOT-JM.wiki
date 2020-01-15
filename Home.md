@@ -4,17 +4,17 @@ Welcome to the 16.1-tecBOOT wiki!
 # Introduction
 Project adapted from http://www.z80.info/jmz8boot.htm
 
-Observe and Question 
+# Observe and Question 
 Find a simple boatloader to transfer code to the TEC1, so larger programs can follow.
 Use  “Z80 Bootloader. Uses NMI, RESET, CLOCK, A15”
 
-Theory - testable
+# Theory - testable
 Bootloading Z80 using NMI, RESET and CLOCK.
 Z80 system without ROM. Using NMI, RESET and CLOCK to bootload.
 
-Prediction
+# Prediction
 
-Method 
+# Method 
 An NMI will push a value on the stack. 
 The value depends on the instruction address at the time where NMI is given. 
 At beginning is the memory contents unknown, 
@@ -96,25 +96,25 @@ Convert pascal listing to
 
 
 
-Test
+# Test
 
-Report, figures, tables
+# Report, figures, tables
 
-Results
+# Results
 
-Discuss objectively, scientific significance 
+# Discuss objectively, scientific significance 
 
-Conclusion 
+# Conclusion 
 
-Acknowledgements
+# Acknowledgements
 Jens.Madsen@post3.tele.dk
 
-References
+# References
 http://www.z80.info/jmz8boot.htm
 http://www.z80.info/interrup.htm
 
 
-Iterate, new hypotheses or predictions
+# Iterate, new hypotheses or predictions
 
 
 
