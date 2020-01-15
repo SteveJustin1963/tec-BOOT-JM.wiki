@@ -32,12 +32,14 @@ And when modifying the instruction at 0066H will it cause 0067H to be stored on 
 Now 0067H is stored. 
 Number of cycles to fill memory:
 
-Any instruction at 0066H:
-The 4-cycle instruction after modifying 0066H:
-Total cycles of fill:
-5+3+3+23 cycles.
-5+3+3+4 cycles.
-ramsize * 49 cycles.
+
+***
+
+
+Any instruction at 0066H: 5+3+3+23 cycles.
+The 4-cycle instruction after modifying 0066H:  5+3+3+4 cycles.
+Total cycles of fill: ramsize * 49 cycles.
+
 The fill is done by releasing the clock and running at 4MHz.
 
 The value 0067H is a 4 cycle load and a 4 cycle nop instruction. 
@@ -119,3 +121,5 @@ http://www.z80.info/interrup.htm
 
 
 
+
+***
