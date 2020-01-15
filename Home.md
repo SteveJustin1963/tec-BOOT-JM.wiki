@@ -118,9 +118,9 @@ http://www.z80.info/interrup.htm
 ## Iterate, new hypotheses or predictions
 
 
-!(jmz80cpu.gif)
+![] (jmz80cpu.gif)
 
-
+![The TEC-1 Prototype](TEC-1-prototype.jpg)
 ***
 
 
