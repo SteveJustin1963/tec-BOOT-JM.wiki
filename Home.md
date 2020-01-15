@@ -22,70 +22,61 @@ document code as flowchart. with https://code2flow.com/
 ## Prediction
 
 ## Method 
-An NMI will push a value on the stack. 
-The value depends on the instruction address at the time where NMI is given. 
-At beginning is the memory contents unknown, 
+An NMI will push a value onto the stack. 
+The value depends on the instruction address at the time when NMI is given. 
+In the beginning the memory contents are unknown, 
 and it is only possible to know the address immediately after NMI is given (0066H). 
-Because instructions is unknown, will it not be possible to know the address later.
-
+Because the instruction is unknown, will it not be possible to know the address later.
 The memory will need to be filled with a known value to control it.
-
-To fill out memory with known values, is a lot of NMI's given until all memory is filled by pushing 0067H to stack.
-
-The value may not actually be 0067H because some instruction is more than one byte. 
-Jump and restarts cause another address too. 
+To fill out memory with known values, a lot of NMI's are given until all memory is filled by pushing 0067H to the stack.
+The value may not actually be 0067H because some instructions are more than one byte. 
+Jump and restarts cause another address as well. 
 But in nearly all cases, will the instruction pushed on the stack not be an instruction that change the address (jump or restart). 
-And when modifying the instruction at 0066H will it cause 0067H to be stored on stack. 
+And when modifying the instruction at 0066H it will cause 0067H to be stored on stack. 
 Now 0067H is stored. 
 Number of cycles to fill memory:
-
-
 ***
-
 Any instruction at 0066H: 5+3+3+23 cycles.
-
 The 4-cycle instruction after modifying 0066H:  5+3+3+4 cycles.
-
 Total cycles of fill: ramsize * 49 cycles.
-
 ***
 
-The fill is done by releasing the clock and running at 4MHz.
-
+The fill is done by releasing (starting) the clock and running at 4MHz.
 The value 0067H is a 4 cycle load and a 4 cycle nop instruction. 
-Now will the known number of clocks to next instruction after 0066H be known. 
-An NMI pushes the instruction address on stack, and set the instruction pointer to 0066H. 
+Now that we known number of clocks cycles to the next instruction after 0066H is known. 
+An NMI pushes the instruction address onto the stack, and sets the instruction pointer to 0066H. 
 The clock is now controlled to the address that should be pushed next.
-
-Now is it possible to load the code by pushing values on the stack by an NMI at the address with the value that should be pushed into memory. Everytime NMI is given is instruction pointer set to 0066H by the processor.
-
+Now is it possible to load the code by pushing values on the stack by an NMI at the address with the value that should be pushed into memory. Everytime NMI is given, its instruction pointer is set to 0066H by the processor.
 It is only possible to use instructions, with instruction code less than the address where the code is stored. 
-If the stack is at top of memory, then most instructions are accessible. 
+If the stack is at the top of memory, then most instructions are accessible. 
 If memory is small is less instructions accessible. 
-To handle this, will it need to be loaded a bootloader. 
-This bootloader use instructions from 0067H to 0100H+$ only, where $ is address of code to store, and the bootloader allow to be runned on a small system with 256 bytes only.
+To handle this, it will need to be loaded as a bootloader. 
+This bootloader use instructions from 0067H to 0100H+$ only, 
+where $ is the address of code to store, 
+and the bootloader is run on a small system with only 256 bytes.
 
-Before loading bootloader, is stack set to the destination address. 
+Before loading bootloader, stack is set to the destination address. 
 The LD SP,n instruction may be placed at any address in memory. 
-It need two pushes, and it is important that first push not disturb the timing. 
+It needs two pushes, and it is important that first push not disturb the timing. 
 
-The push, will need to store instructions that is four cycles, even they are intended for loading the stack. 
-The stack load operation has more cycles, but it will not disturb timing, since it is last word to store. 
+The push, will need to store instructions that are four cycles, even if they are intended for loading the stack. 
+The stack load operation has more cycles, but it will not disturb timing, since it is the last word to store. 
 SP is now known after the memory has been executed. 
 This is done by running the clock at 4MHz.
 
 The LD SP,n is somewhere in memory, and the addresses used for pushing values by NMI, need to be known. 
-A fill by making lot of NMI's will push 0067H from SP and down. 
+A fill by making a lot of NMI's will push 0067H from SP and down. 
 A typical SP is 402H. 
-(0404H + 0231H stored, where 0404H is two 4 cycles INC B instructions.). NMI is given until SP is down at 0066H. 
+(0404H + 0231H stored, where 0404H is two 4 cycles INC B instructions.). 
+NMI is given until SP is down at 0066H. 
 The 67H 00H instructions is stored on stack, and will cause the number of clocks to be known. 
-Now is numbers between 0067H to 0400H able to be pushed on stack.
+Now it is numbered between 0067H to 0400H and is able to be pushed onto the stack.
 
 First a special bootloader is saved into memory. 
 The bootloader only use instructions from 0067H to 0113H. 
 It is possible to use on a small 256 byte system (8085 + 8155 only). 
 The bootloader is stored at 0000H to 001BH and a 256 byte system use address 00H..1BH for instructions in range 0100H to 0100H+$. 
-These instruction need to be stored before the address is used. 
+These instructions need to be stored before the address is used. 
 Address is stored from top, and the instructions that use 0100H to 0113H is not in 0000H to 0013H address room.
 
 The bootloader uses reset, and clock to store (or read) data. Operation depends on instruction at reset.
@@ -103,8 +94,6 @@ Pascal Source to control
  - use lpt port
 
 Convert pascal listing to 
-
-
 
 
 
@@ -133,3 +122,5 @@ http://www.z80.info/interrup.htm
 
 
 ***
+
+
