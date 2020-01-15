@@ -1,6 +1,7 @@
 Welcome to the 16.1-tecBOOT wiki!
 A simple TEC-1 bootloader using NMI, RESET, CLOCK, A15 and 2 chip TTL.
-![jmz80cpu] (jmz80cpu.jpg)
+![jmz80cpu] (//github.com/SteveJustin1963/16.1-tecBOOT/blob/master/jmz80cpu.jpg)
+![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/jmz80cpu.jpg)
 
 ## Introduction
 Project adapted from http://www.z80.info/jmz8boot.htm
