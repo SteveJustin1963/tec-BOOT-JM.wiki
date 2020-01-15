@@ -1,11 +1,7 @@
 Welcome to the 16.1-tecBOOT wiki!
 
 
-
-Abstract
-Some simple hw+sw to upload more sw
-
-Introduction 
+# **Introduction **
 Project adapted from http://www.z80.info/jmz8boot.htm
 
 Observe and Question 
