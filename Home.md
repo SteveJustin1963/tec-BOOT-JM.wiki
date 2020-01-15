@@ -126,7 +126,7 @@ http://www.z80.info/interrup.htm
 
 ![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/jmz80cpu.gif)
 ![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/jmz80osc.gif)
- 
+![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/ppp.png) 
 ***
 
 
