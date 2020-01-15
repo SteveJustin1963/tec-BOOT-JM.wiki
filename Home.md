@@ -4,6 +4,7 @@ A simple TEC-1 bootloader using NMI, RESET, CLOCK, A15 and 2 chip TTL.
 
 # Introduction
 Project adapted from http://www.z80.info/jmz8boot.htm
+https://www.apriorit.com/dev-blog/66-develop-boot-loader
 
 
 # Observe and Question 
