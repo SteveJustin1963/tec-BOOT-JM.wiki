@@ -118,7 +118,7 @@ http://www.z80.info/interrup.htm
 ## Iterate, new hypotheses or predictions
 
 
-
+!(jmz80cpu.gif)
 
 
 ***
