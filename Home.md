@@ -35,10 +35,13 @@ Number of cycles to fill memory:
 
 ***
 
-
 Any instruction at 0066H: 5+3+3+23 cycles.
+
 The 4-cycle instruction after modifying 0066H:  5+3+3+4 cycles.
+
 Total cycles of fill: ramsize * 49 cycles.
+
+***
 
 The fill is done by releasing the clock and running at 4MHz.
 
