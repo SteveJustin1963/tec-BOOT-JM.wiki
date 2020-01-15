@@ -1,7 +1,7 @@
 Welcome to the 16.1-tecBOOT wiki!
 
 
-# **Introduction **
+# Introduction
 Project adapted from http://www.z80.info/jmz8boot.htm
 
 Observe and Question 
