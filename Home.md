@@ -4,6 +4,10 @@ A simple TEC-1 bootloader using NMI, RESET, CLOCK, A15 and 2 chip TTL.
 ![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/tecBOOT.png)
 ![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/jmz80cpu.jpg)
 
+![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/jmz80cpu.gif)
+![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/jmz80osc.gif)
+![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/ppp.png) 
+ 
 ## Introduction
 Project adapted from http://www.z80.info/jmz8boot.htm
 https://www.apriorit.com/dev-blog/66-develop-boot-loader
@@ -122,10 +126,6 @@ http://www.z80.info/interrup.htm
 
 
 
-![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/jmz80cpu.gif)
-![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/jmz80osc.gif)
-![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/ppp.png) 
- 
 
 
 ## Iterate, new hypotheses or predictions
