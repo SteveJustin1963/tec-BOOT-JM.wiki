@@ -19,16 +19,16 @@ hardware and software project
 
 ## Prediction
 Data transfer over PC centronics parallel ports D0, D1, D2, D3 and 2 control lines; ACK and BUSY 
-
-
-Their test rig contains z80, ram and driver cct. simplify to minimum 
 ![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/ppp.png) 
 
-
+Their test rig contains z80, ram and driver cct. Simplify this to minimum. 
 ![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/jmz80cpu.jpg)
+
+Their circuit;
 ![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/jmz80cpu.gif)
 ![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/jmz80osc.gif)
 
+Simplified result;
 Convert circuit to https://easyeda.com/editor#id=e186dba869934f3b9afc585dbc642513
 
 
