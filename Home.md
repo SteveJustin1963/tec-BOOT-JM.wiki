@@ -15,17 +15,28 @@ hardware and software project
 
 
 ## Theory - testable
-Uses PC centronics parallel port D0, D1, D2, D3 
 
-and 2 control lines; ACK goes to GND and BUSY driven by A15
-
-Circuit connects to NMI, RESET, CLOCK, A15”
 
 ## Prediction
+Data transfer over PC centronics parallel ports D0, D1, D2, D3 and 2 control lines; ACK and BUSY 
+
+
+Their test rig contains z80, ram and driver cct. simplify to minimum 
+![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/ppp.png) 
+
+
+![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/jmz80cpu.jpg)
+![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/jmz80cpu.gif)
+![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/jmz80osc.gif)
+
+Convert circuit to https://easyeda.com/editor#id=e186dba869934f3b9afc585dbc642513
+
+
 
 ## Method 
-simplify and adapt circuit for the TEC-1
-https://easyeda.com/editor#id=e186dba869934f3b9afc585dbc642513
+
+
+
 
 
 
@@ -134,9 +145,5 @@ http://www.z80.info/interrup.htm
 
 
 
-![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/jmz80cpu.jpg)
-![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/jmz80cpu.gif)
-![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/jmz80osc.gif)
-![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/ppp.png) 
- 
+
 
