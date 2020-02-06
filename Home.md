@@ -15,9 +15,6 @@ hardware and software project
 
 
 ## Theory - testable
-
-
-## Prediction
 Data transfer over PC centronics parallel ports D0, D1, D2, D3 and 2 control lines; ACK and BUSY 
 ![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/ppp.png) 
 
@@ -31,6 +28,9 @@ Their circuit;
 Simplified result;
 Convert circuit to https://easyeda.com/editor#id=e186dba869934f3b9afc585dbc642513
 ![](https://github.com/SteveJustin1963/tec-BOOT/blob/master/simple.png)
+
+## Prediction
+
 
 
 ## Method 
