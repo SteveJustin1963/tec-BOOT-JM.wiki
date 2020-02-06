@@ -21,8 +21,9 @@ Data transfer over PC centronics (https://en.wikipedia.org/wiki/Parallel_port) p
 Their test rig contains z80, ram and driver cct. Simplify this to minimum. 
 ![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/jmz80cpu.jpg)
 
-Their circuit;
+Their circuit; ACK t0 VCC seems right, active high
 ![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/jmz80cpu.gif)
+ACK t0 GND is wrong
 ![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/jmz80osc.gif)
 
 Simplified result;
