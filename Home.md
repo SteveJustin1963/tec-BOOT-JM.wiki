@@ -29,21 +29,21 @@ Simplified result;
 Convert circuit to https://easyeda.com/editor#id=e186dba869934f3b9afc585dbc642513
 ![](https://github.com/SteveJustin1963/tec-BOOT/blob/master/simple.png)
 
-## Prediction
+Compile their pascal code.
 
+## Prediction
+Code will transfer
 
 
 ## Method 
-
-
-
-
-
+Their method; decipher this mumbo jumbo…
 
 An NMI will push a value onto the stack. 
 The value depends on the instruction address at the time when NMI is given. 
+
 In the beginning the memory contents are unknown, 
 and it is only possible to know the address immediately after NMI is given (0066H). 
+
 Because the instruction is unknown, will it not be possible to know the address later.
 The memory will need to be filled with a known value to control it.
 To fill out memory with known values, a lot of NMI's are given until all memory is filled by pushing 0067H to the stack.
