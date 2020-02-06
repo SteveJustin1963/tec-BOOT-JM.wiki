@@ -3,7 +3,7 @@ Welcome to the 16.1-tecBOOT wiki!
 
 
 ## Introduction
-A simple TEC-1 bootloader, to transfer code from PC to TEC-1.
+Adapt a simple Z80 bootloader the TEC-1, to transfer programs from a PC over a centronics parallel port.
 
 ## Observe and Question 
 Its not easy to transfer large programs to the TEC-1. 
@@ -13,8 +13,6 @@ A search turned up;
 http://www.z80.info/jmz8boot.htm
 hardware and software project
 
-https://www.apriorit.com/dev-blog/66-develop-boot-loader
-theory
 
 ## Theory - testable
 Uses PC centronics parallel port D0, D1, D2, D3
