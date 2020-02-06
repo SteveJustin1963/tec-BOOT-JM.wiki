@@ -1,19 +1,28 @@
 Welcome to the 16.1-tecBOOT wiki!
 
-A simple TEC-1 bootloader using NMI, RESET, CLOCK, A15 and 2 chip TTL.
+
 
 ## Introduction
-Project adapted from http://www.z80.info/jmz8boot.htm
-https://www.apriorit.com/dev-blog/66-develop-boot-loader
-
+A simple TEC-1 bootloader, to transfer code from PC to TEC-1.
 
 ## Observe and Question 
-Find a simple boatloader to transfer code to the TEC1, so larger programs can follow.
-Use  “Z80 Bootloader. Uses NMI, RESET, CLOCK, A15”
+Its not easy to transfer large programs to the TEC-1. 
+A boot loader is needed.
+
+A search turned up; 
+
+http://www.z80.info/jmz8boot.htm
 
 ## Theory - testable
-Bootloading Z80 using NMI, RESET and CLOCK.
-Z80 system without ROM. Using NMI, RESET and CLOCK to bootload.
+
+
+Uses PC centronics parallel port D0, D1, D2, D3
+
+
+Circuit connects to NMI, RESET, CLOCK, A15”
+
+
+https://www.apriorit.com/dev-blog/66-develop-boot-loader
 
 
 
@@ -21,6 +30,11 @@ Z80 system without ROM. Using NMI, RESET and CLOCK to bootload.
 ## Prediction
 
 ## Method 
+simplify and adapt circuit for the TEC-1
+https://easyeda.com/editor#id=e186dba869934f3b9afc585dbc642513
+
+
+
 An NMI will push a value onto the stack. 
 The value depends on the instruction address at the time when NMI is given. 
 In the beginning the memory contents are unknown, 
@@ -131,3 +145,4 @@ http://www.z80.info/interrup.htm
 ![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/jmz80osc.gif)
 ![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/ppp.png) 
  
+
