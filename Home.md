@@ -15,7 +15,9 @@ hardware and software project
 
 
 ## Theory - testable
-Uses PC centronics parallel port D0, D1, D2, D3
+Uses PC centronics parallel port D0, D1, D2, D3 
+
+and 2 control lines; ACK goes to GND and BUSY driven by A15
 
 Circuit connects to NMI, RESET, CLOCK, A15”
 
