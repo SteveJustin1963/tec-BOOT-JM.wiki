@@ -10,22 +10,13 @@ Its not easy to transfer large programs to the TEC-1.
 A boot loader is needed.
 
 A search turned up; 
-
 http://www.z80.info/jmz8boot.htm
-
-## Theory - testable
-
-
-Uses PC centronics parallel port D0, D1, D2, D3
-
-
-Circuit connects to NMI, RESET, CLOCK, A15”
-
-
 https://www.apriorit.com/dev-blog/66-develop-boot-loader
 
+## Theory - testable
+Uses PC centronics parallel port D0, D1, D2, D3
 
-
+Circuit connects to NMI, RESET, CLOCK, A15”
 
 ## Prediction
 
