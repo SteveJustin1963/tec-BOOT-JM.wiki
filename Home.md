@@ -30,7 +30,7 @@ Their circuit;
 
 Simplified result;
 Convert circuit to https://easyeda.com/editor#id=e186dba869934f3b9afc585dbc642513
-
+![](https://github.com/SteveJustin1963/tec-BOOT/blob/master/simple.png)
 
 
 ## Method 
