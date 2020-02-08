@@ -23,7 +23,9 @@ Their test rig contains z80, ram and driver cct. Simplify this to minimum.
 
 Their circuit; ACK to VCC seems right, active high
 ![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/jmz80cpu.gif)
-ACK t0 GND is wrong
+
+ACK to GND is wrong
+
 ![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/jmz80osc.gif)
 
 Simplified result;
