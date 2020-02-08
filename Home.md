@@ -46,10 +46,17 @@ The value depends on the instruction address at the time when NMI is given.
 In the beginning the memory contents are unknown, 
 and it is only possible to know the address immediately after NMI is given (0066H). 
 
-Because the instruction is unknown, will it not be possible to know the address later.
+Because the instruction is unknown, 
+will it not be possible to know the address later.
 The memory will need to be filled with a known value to control it.
-To fill out memory with known values, a lot of NMI's are given until all memory is filled by pushing 0067H to the stack.
-The value may not actually be 0067H because some instructions are more than one byte. 
+
+To fill out memory with known values, 
+a lot of NMI's are given until all memory is filled 
+by pushing 0067H to the stack.
+
+The value may not actually be 0067H because 
+some instructions are more than one byte. 
+
 Jump and restarts cause another address as well. 
 But in nearly all cases, will the instruction pushed on the stack not be an instruction that change the address (jump or restart). 
 And when modifying the instruction at 0066H it will cause 0067H to be stored on stack. 
