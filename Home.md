@@ -3,11 +3,20 @@ Welcome to the 16.1-tecBOOT wiki!
 
 
 ## Introduction
-Adapt a simple Z80 bootloader the TEC-1, to transfer programs from a PC over a centronics parallel port.
+
+
+Adapt a simple Z80 bootloader to the TEC-1, to transfer programs from a PC over a centronics parallel port.
 
 ## Observe and Question 
-Its not easy to transfer large programs to the TEC-1. 
-A boot loader is needed.
+
+Code loading methods;
+* Hand loaded, hex pad
+* ROM emulator by BG
+* Burn a ROM and boot
+* DAT audio port 
+* Audio conversion app, audio 3.5mm jack to Tape Converter Adapter
+* tec-BANG; bit bang serial with transfer app
+* Binary transfer from PC parallel port thru circuit .. this project
 
 A search turned up; 
 http://www.z80.info/jmz8boot.htm
