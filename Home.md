@@ -9,13 +9,13 @@ Adapt a simple Z80 bootloader to the TEC-1, to transfer programs from a PC over 
 
 ## Observe and Question 
 
-Code loading methods;
-* Hand loaded, hex pad
-* ROM emulator by BG
-* Burn a ROM and boot
-* DAT audio port 
-* Audio conversion app, audio 3.5mm jack to Tape Converter Adapter
-* tec-BANG; bit bang serial with transfer app
+Code loading methods; 
+* Hand loaded, hex pad 
+* ROM emulator by BG 
+* Burn a ROM and boot 
+* tec-DAT audio port, cassette or audio 3.5mm jack to Tape Converter Adapter 
+* optional data to audio conversion app 
+* tec-BANG; bit bang serial with transfer app 
 * Binary transfer from PC parallel port thru circuit .. this project
 
 A search turned up; 
