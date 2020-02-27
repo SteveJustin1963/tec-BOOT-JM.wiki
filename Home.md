@@ -1,9 +1,6 @@
 Welcome to the 16.1-tecBOOT wiki!
 
-
-
 ## Introduction
-
 
 Adapt a simple Z80 bootloader to the TEC-1, to transfer programs from a PC over a centronics parallel port.
 
@@ -25,17 +22,20 @@ hardware and software project
 
 ## Theory - testable
 Data transfer over PC centronics (https://en.wikipedia.org/wiki/Parallel_port) parallel ports D0, D1, D2, D3 and 2 control lines; ACK and BUSY 
-![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/ppp.png) 
+![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/images/ppp.png) 
+
 
 Their test rig contains z80, ram and driver cct. Simplify this to minimum. 
-![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/jmz80cpu.jpg)
+![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/images/jmz80cpu.jpg)
+
+
 
 Their circuit; ACK to VCC seems right, active high
-![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/jmz80cpu.gif)
+![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/images/jmz80cpu.gif)
 
 ACK to GND is wrong
 
-![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/jmz80osc.gif)
+![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/images/jmz80osc.gif)
 
 Simplified result;
 Convert circuit go here https://easyeda.com/editor#id=e186dba869934f3b9afc585dbc642513
