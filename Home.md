@@ -6,19 +6,18 @@ Adapt a simple Z80 bootloader to the TEC-1, to transfer programs from a PC over 
 
 ## Observe and Question 
 
-Code loading methods; 
+Find alternative to current loading methods; 
 * Hand loaded, hex pad 
 * ROM emulator by BG 
 * Burn a ROM and boot 
 * tec-DAT audio port, cassette or audio 3.5mm jack to Tape Converter Adapter 
 * optional data to audio conversion app 
 * tec-BANG; bit bang serial with transfer app 
-* Binary transfer from PC parallel port thru circuit .. this project
 
-A search turned up; 
-http://www.z80.info/jmz8boot.htm
-hardware and software project
+A search turned up; http://www.z80.info/jmz8boot.htm
+Binary transfer from PC parallel to Z80 target
 
+Test and adapt in this project
 
 ## Theory - testable
 Data transfer over PC centronics (https://en.wikipedia.org/wiki/Parallel_port) parallel ports D0, D1, D2, D3 and 2 control lines; ACK and BUSY 
