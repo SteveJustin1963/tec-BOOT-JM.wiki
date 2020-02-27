@@ -42,15 +42,8 @@ Convert circuit go here https://easyeda.com/editor#id=e186dba869934f3b9afc585dbc
 
 ![](https://github.com/SteveJustin1963/tec-BOOT/blob/master/images/simple.png)
 
-Compile their pascal code.
 
 ## Prediction
-Code will transfer
-
-
-## Method 
-Their method; decipher this mumbo jumbo…
-
 An NMI will push a value onto the stack. 
 The value depends on the instruction address at the time when NMI is given. 
 
@@ -125,11 +118,10 @@ As far as I see may the method be used for a wide range of CPU's. I have only te
 
 The code, and the schematic is attached to this document.
 
-Circuit and Oscillator
-See next pages
+ 
 
 Pascal Source to control
- - use lpt port
+Http:// code
 
 ***
 
@@ -138,6 +130,11 @@ Learn Turbo Pascal,
 document code as flowchart. with https://code2flow.com/
 
 ***
+
+
+## Method 
+Compile their pascal code.
+
 
 
 ## Test
