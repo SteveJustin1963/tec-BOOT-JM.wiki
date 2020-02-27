@@ -38,7 +38,7 @@ ACK to GND is wrong
 ![](https://github.com/SteveJustin1963/16.1-tecBOOT/blob/master/images/jmz80osc.gif)
 
 Simplified result;
-Convert circuit go here https://easyeda.com/editor#id=e186dba869934f3b9afc585dbc642513
+Convert circuit; https://easyeda.com/editor#id=e186dba869934f3b9afc585dbc642513
 
 ![](https://github.com/SteveJustin1963/tec-BOOT/blob/master/images/simple.png)
 
@@ -118,28 +118,18 @@ As far as I see may the method be used for a wide range of CPU's. I have only te
 
 The code, and the schematic is attached to this document.
 
- 
-
-Pascal Source to control
-Http:// code
-
-***
-
-Convert pascal listing to 
-Learn Turbo Pascal, 
-document code as flowchart. with https://code2flow.com/
-
-***
 
 
 ## Method 
-Compile their pascal code.
-
+1. Compile their pascal code.
+2. Load code
+3. transfer
 
 
 ## Test
 
 ## Report, figures, tables
+
 
 ## Results
 
@@ -159,7 +149,9 @@ http://www.z80.info/interrup.htm
 
 
 ## Iterate, new hypotheses or predictions
+document code as flowchart with https://code2flow.com/
 
+Learn Turbo Pascal
 
 
 
