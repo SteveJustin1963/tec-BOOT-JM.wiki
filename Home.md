@@ -125,7 +125,7 @@ The code, and the schematic is attached to this document.
 3. transfer
 
 
-## Test
+## Test Journal
 
 ## Report, figures, tables
 
