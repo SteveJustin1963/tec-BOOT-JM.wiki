@@ -119,7 +119,7 @@ The bootloader is not critical to which value to store, and it is possible to ch
 
 As far as I see may the method be used for a wide range of CPU's. I have only tested it on Z80A, but more processors may be able to bootload using the method.
 
-The code, and the schematic is attached to this document.
+The [Pascal] code, and the schematic is attached to [the original] document.
 
 
 
