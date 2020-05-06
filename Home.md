@@ -157,10 +157,3 @@ from FB...John Hardy; "In case any one gets the wrong idea. I was very big into 
 
 
 
-document code as flowchart with https://code2flow.com/
-
-Learn Turbo Pascal
-
-
-
-
