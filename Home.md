@@ -1,8 +1,9 @@
 Welcome to the tec-BOOT-JM wiki!
 
 ## Introduction
+This project is copied and based on the previous work of Jens.Madsen@post3.tele.dk
 
-Adapt a simple Z80 bootloader to the TEC-1, to transfer programs from a PC over a centronics parallel port.
+Goal to adapt his simple Z80 bootloader, to transfer code from a PC over a centronics parallel port into the TEC-1.
 
 ## Observe and Question 
 
