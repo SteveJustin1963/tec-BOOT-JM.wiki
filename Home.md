@@ -40,7 +40,7 @@ ACK to GND is wrong
 Simplified result;
 Convert circuit; https://easyeda.com/editor#id=e186dba869934f3b9afc585dbc642513
 
-![](https://github.com/SteveJustin1963/tec-BOOT/blob/master/images/simple.png)
+![](https://github.com/SteveJustin1963/tec-BOOT/blob/master/images/simple2.png)
 
 
 ## Prediction
