@@ -45,7 +45,8 @@ Convert circuit; https://easyeda.com/editor#id=e186dba869934f3b9afc585dbc642513
 
 ## Prediction
 
-Frpm Jens notes (english alterted to make more readable) .....
+From Jen's notes (english alterted to make more readable) .....
+
 " ... An NMI will push a value onto the stack. 
 The value depends on the instruction address at the time when NMI is given. 
 
