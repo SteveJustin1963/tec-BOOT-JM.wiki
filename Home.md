@@ -1,4 +1,4 @@
-Welcome to the 16.1-tecBOOT wiki!
+Welcome to the tec-BOOT-JM wiki!
 
 ## Introduction
 
