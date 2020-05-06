@@ -152,6 +152,11 @@ http://www.z80.info/interrup.htm
 
 
 ## Iterate, new hypotheses or predictions
+from FB...John Hardy; "In case any one gets the wrong idea. I was very big into Turbo/Borland Pascal. Ken has preserved a lot of the code that he and I wrote in the early 1990s."
+* request John to code something into a JS web app to do what this pascal code does.
+
+
+
 document code as flowchart with https://code2flow.com/
 
 Learn Turbo Pascal
