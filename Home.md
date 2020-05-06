@@ -155,5 +155,6 @@ http://www.z80.info/interrup.htm
 from FB...John Hardy; "In case any one gets the wrong idea. I was very big into Turbo/Borland Pascal. Ken has preserved a lot of the code that he and I wrote in the early 1990s."
 * request John to code something into a JS web app to do what this pascal code does.
 
+* suspect as cct is so simple a hack can be made on the tec1 to eliminate adding these parts
 
 
