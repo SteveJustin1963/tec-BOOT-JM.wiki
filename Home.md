@@ -152,9 +152,11 @@ http://www.z80.info/interrup.htm
 
 
 ## Iterate, new hypotheses or predictions
-from FB...John Hardy; "In case any one gets the wrong idea. I was very big into Turbo/Borland Pascal. Ken has preserved a lot of the code that he and I wrote in the early 1990s."
+1/ * suspect as cct is so simple a hack can be made on the tec1 to eliminate adding these parts
+
+
+2/ from FB...John Hardy; "In case any one gets the wrong idea. I was very big into Turbo/Borland Pascal. Ken has preserved a lot of the code that he and I wrote in the early 1990s."
 * request John to code something into a JS web app to do what this pascal code does.
 
-* suspect as cct is so simple a hack can be made on the tec1 to eliminate adding these parts
 
-
+3/ "It takes a source address in HL, a target address in DE, and a 16-bit count in BC. When executed, LDIR will load a byte from the address pointed to by HL, and store it at the address pointed to by DE. It will then increment HL and DE, decrement BC and repeat the whole load/store/increment/decrement dance until BC is 0. An entire memory block could be copied in a single instruction! Copying one byte this way cost 21 cycles though so it wasn’t exactly fast, for a few dozen kilobytes LDIR would take multiple seconds to complete." (https://floooh.github.io/2016/06/15/the-amazing-z80.html) 
