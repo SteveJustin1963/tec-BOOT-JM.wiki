@@ -1,7 +1,7 @@
 Welcome to the tec-BOOT-JM wiki!
 
 ## Introduction
-The is a way to load with "SERIAL ROUTINES FOR THE TEC" page 24 of https://github.com/SteveJustin1963/tec-BOOKS/blob/master/TE/Mag/tec_times_1990_03.pdf
+There is a way to load with "SERIAL ROUTINES FOR THE TEC" page 24 of https://github.com/SteveJustin1963/tec-BOOKS/blob/master/TE/Mag/tec_times_1990_03.pdf
 
 This is another project cloned and acknowledged from the work of Jens.Madsen@post3.tele.dk . Thankyou. 
 
