@@ -1,9 +1,11 @@
 Welcome to the tec-BOOT-JM wiki!
 
 ## Introduction
-This project is copied and based on the previous work of Jens.Madsen@post3.tele.dk
+The is a way to load with "SERIAL ROUTINES FOR THE TEC" page 24 of https://github.com/SteveJustin1963/tec-BOOKS/blob/master/TE/Mag/tec_times_1990_03.pdf
 
-Goal to adapt his simple Z80 bootloader, to transfer code from a PC over a centronics parallel port into the TEC-1.
+This is another project cloned and acknowledged from the work of Jens.Madsen@post3.tele.dk . Thankyou. 
+
+Goal to adapt Jens' simple Z80 bootloader, to transfer code from a PC over a centronics parallel port into the TEC-1.
 
 ## Observe and Question 
 
